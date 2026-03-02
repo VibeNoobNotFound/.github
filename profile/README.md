@@ -16,7 +16,7 @@ Experimental software that probably works. Heavy use of AI assistance (Gemini, C
 - Build things that solve actual problems
 - Open source everything
 - Document the weird choices
-- AI is a tool, not a crutch
+- AI is a tool, not a crutch. But this organization is built just for work of AIs.
 
 ## Tech Stack (Usually)
 
