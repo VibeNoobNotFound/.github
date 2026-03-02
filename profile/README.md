@@ -9,6 +9,7 @@ Experimental software that probably works. Heavy use of AI assistance (Gemini, C
 ### Notable Projects
 
 - **[Aether](https://github.com/VibeNoobNotFound/Aether)** - Universal game launcher for macOS. Hybrid Swift + .NET architecture because I couldn't decide.
+- **[NetDex2D](https://github.com/VibeNoobNotFound/NetDex2D)** - AI recreation of my Omi Engine [NetDex](https://github.com/NoobNotFound/NetDex) with 2D graphics. Made in godot with C#.
 
 ## Philosophy
 
